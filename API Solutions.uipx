@@ -1,5 +1,6 @@
 {
   "SolutionId": "27da4362-c0a2-4988-83a2-f905c3eb6f9a",
+  "Description": "designed to monitor the health and availability of an application/server before starting any business automation. The workflow verifies whether the application is live, slow to respond, or unavailable, helping prevent bot failures and unnecessary retries.",
   "Projects": [
     {
       "Id": "fc428c37-79f3-4765-be14-a5e25519ac72",
