@@ -1,0 +1,10 @@
+{
+  "SolutionId": "27da4362-c0a2-4988-83a2-f905c3eb6f9a",
+  "Projects": [
+    {
+      "Id": "fc428c37-79f3-4765-be14-a5e25519ac72",
+      "Type": "Api",
+      "ProjectRelativePath": "API_AppHealthCheck/project.uiproj"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "Name": "API_AppHealthCheck",
+  "MainFile": "Workflow.json",
+  "ProjectType": "Api"
+}
