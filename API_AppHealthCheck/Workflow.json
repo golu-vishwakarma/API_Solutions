@@ -3,8 +3,8 @@
     "dsl": "1.0.0",
     "name": "Workflow",
     "tags": {
-      "projectId": "uip-sw-local://Folder/d2f6efc3-1662-4f7d-8189-3d85e829616b/API_AppHealthCheck",
-      "solutionId": "uip-sw-local://Folder/d2f6efc3-1662-4f7d-8189-3d85e829616b"
+      "projectId": "cb4af0aa",
+      "solutionId": "84611ae4"
     },
     "version": "0.0.1",
     "namespace": "default",
